@@ -15,17 +15,17 @@ export default function ReservaSection() {
 
         <div className="flex flex-col md:flex-row justify-center items-center gap-4">
           <a
-            href="https://wa.me/557399699318?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva."
+            href="https://wa.me/5573999453275?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 bg-white text-[#8B1C1C] font-semibold px-6 py-3 rounded-xl hover:bg-gray-100 transition"
           >
             <Phone className="h-5 w-5" />
-            73 9969-9318
+            73 99945-3275
           </a>
 
           <a
-            href="https://www.instagram.com/jaquelineaquinoremax"
+            href="https://www.instagram.com/"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 border-2 border-white text-white font-semibold px-6 py-3 rounded-xl hover:bg-white hover:text-[#8B1C1C] transition"

@@ -20,7 +20,7 @@ export default function FooterInfo() {
         {/* Insta*/}
         <div>
           <h3 className="text-lg font-semibold text-gray-900 mb-2">Instagram</h3>
-          <p className="text-gray-600">@jaquelineaquinoremax</p>
+          <p className="text-gray-600">Rafaella Rocha</p>
           <p className="text-gray-600">Resposta em até 24h</p>
         </div>
       </div>

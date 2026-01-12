@@ -150,7 +150,7 @@ export default function Home() {
               </a>
 
               <a
-                href="https://wa.me/557399699318?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva."
+                href="https://wa.me/5573999453275?text=Olá!%20Gostaria%20de%20fazer%20uma%20reserva."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="border border-white hover:bg-white hover:text-black font-semibold py-3 px-6 rounded-lg flex items-center justify-center gap-2 transition"
